@@ -1,0 +1,7 @@
+{
+  "name": "GeoGuide AI",
+  "description": "An interactive map-based chatbot using Gemini's Google Maps and Search Grounding to provide real-time, location-aware answers.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
